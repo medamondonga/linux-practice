@@ -1,2 +1,2 @@
 #!/bin/bash
-curl https://google.com
+sudo apt install httpd
