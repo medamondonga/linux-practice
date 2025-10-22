@@ -1,2 +1,2 @@
 #!/bin/bash
-sudo apt install httpd
+sudo apt install apache2
